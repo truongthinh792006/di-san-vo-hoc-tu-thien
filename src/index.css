@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+
+  --color-obsidian: #12100E;
+  --color-obsidian-soft: #1B1714;
+  --color-wood-dark: #2A1D14;
+  --color-wood: #3B281B;
+  --color-wood-light: #5C3D28;
+  --color-bronze: #C69C4D;
+  --color-bronze-light: #D9B66C;
+  --color-bronze-dark: #8E6B2E;
+  --color-ivory: #F6F1E7;
+  --color-ivory-muted: #D8CEBE;
+  --color-parchment: #EDE4D3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-obsidian);
+    color: var(--color-ivory);
+  }
+
+  h1, h2, h3, h4, .font-heritage {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Họa tiết trống đồng & giấy cổ nhẹ nhàng, không gây rối mắt */
+.bg-heritage-pattern {
+  background-color: #12100E;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(198, 156, 77, 0.08) 0%, transparent 55%),
+    radial-gradient(circle at 15% 40%, rgba(92, 61, 40, 0.12) 0%, transparent 45%),
+    url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C69C4D' stroke-opacity='0.045' stroke-width='1'%3E%3Ccircle cx='60' cy='60' r='48'/%3E%3Ccircle cx='60' cy='60' r='34' stroke-dasharray='4 4'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Cpath d='M60 12v10M60 98v10M12 60h10M98 60h10'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-parchment-card {
+  background: linear-gradient(145deg, rgba(42, 29, 20, 0.72) 0%, rgba(27, 23, 20, 0.92) 100%);
+  border: 1px solid rgba(198, 156, 77, 0.22);
+}
+
+.heritage-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(198, 156, 77, 0.45), transparent);
+}
+
+/* Chuyển trang nhẹ nhàng */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: fadeSlideIn 0.35s ease-out forwards;
+}
+
+/* Thanh cuộn tinh tế */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #12100E;
+}
+::-webkit-scrollbar-thumb {
+  background: #3B281B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8E6B2E;
+}

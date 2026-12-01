@@ -1,0 +1,569 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-12-01",
+  "sources": [
+    {
+      "id": "src-soha-xuyen-tam-cuoc",
+      "title": "Giải mã tuyệt kỹ 'Xuyên tâm cước' của chưởng môn phái võ 'đả hổ'",
+      "author": "Ban Biên Tập Thể Thao Soha (tổng hợp tư liệu)",
+      "publisher": "Soha.vn",
+      "publishedDate": "2020-03-24",
+      "url": "https://soha.vn/giai-ma-tuyet-ky-xuyen-tam-cuoc-cua-chuong-mon-phai-vo-da-ho-20200324091901125.htm",
+      "note": "Nguồn tham khảo về tuyệt kỹ Xuyên tâm cước, hệ thống 200 bài quyền và binh khí do cố võ sư Hồ Văn Lành sưu tầm, gìn giữ."
+    },
+    {
+      "id": "src-soha-hoan-luong",
+      "title": "Màn đánh lén nhớ đời ở Sài Gòn và chặng đường hoàn lương của cao đồ phái võ 'đả hổ'",
+      "author": "Ban Biên Tập Thể Thao Soha (tổng hợp tư liệu)",
+      "publisher": "Soha.vn",
+      "publishedDate": "2020-04-09",
+      "url": "https://soha.vn/man-danh-len-nho-doi-o-sai-gon-va-chang-duong-hoan-luong-cua-cao-do-phai-vo-da-ho-20200409075758365.htm",
+      "note": "Nguồn tham khảo về quá trình cảm hóa người lầm lỡ tại khu vực Cầu Muối – Sài Gòn và võ đường Từ Thiện."
+    },
+    {
+      "id": "src-thanhnien-huyen-thoai",
+      "title": "Huyền thoại võ lâm Tân Khánh - Bà Trà",
+      "author": "Báo Thanh Niên",
+      "publisher": "Báo Thanh Niên",
+      "publishedDate": "2021-02",
+      "url": "https://thanhnien.vn/huyen-thoai-vo-lam-tan-khanh-ba-tra-1851422928.htm",
+      "note": "Tư liệu về nguồn gốc môn phái Võ Lâm Tân Khánh – Bà Trà, giai thoại bà Võ Thị Trà và việc được công nhận Di sản văn hóa phi vật thể quốc gia."
+    },
+    {
+      "id": "src-thuvien-binhduong-article",
+      "title": "Tư liệu về Võ lâm Tân Khánh – Bà Trà",
+      "author": "Thư viện Tỉnh Bình Dương",
+      "publisher": "Thư viện Bình Dương",
+      "url": "https://www.thuvienbinhduong.org.vn/?ArticleId=1060f6a7-9f83-46aa-82f9-6472dd0e010b",
+      "note": "Cổng tư liệu địa chí tỉnh Bình Dương về di sản võ cổ truyền Tân Khánh – Bà Trà."
+    },
+    {
+      "id": "src-tuoitre-41-nam",
+      "title": "Chuyện kể sau 41 năm...",
+      "author": "Báo Tuổi Trẻ",
+      "publisher": "Báo Tuổi Trẻ",
+      "publishedDate": "2016-05-01",
+      "url": "https://tuoitre.vn/chuyen-ke-sau-41-nam-1093636.htm",
+      "note": "Bài ghi chép về cha con võ sư Hồ Văn Lành – Hồ Tường kiên trì giữ lửa môn phái sau năm 1975."
+    },
+    {
+      "id": "src-vocotruyen-2019",
+      "title": "Chuyên mục tư liệu Võ cổ truyền Việt Nam (tháng 11/2019)",
+      "author": "Ban Biên Tập Võ Cổ Truyền",
+      "publisher": "VoCoTruyen.vn",
+      "publishedDate": "2019-11",
+      "url": "https://www.vocotruyen.vn/2019/11/",
+      "note": "Lưu trữ các bài viết về võ sư Hồ Văn Lành (Từ Thiện) và các dòng võ miền Nam."
+    },
+    {
+      "id": "src-thuvien-binhduong-home",
+      "title": "Cổng thông tin Thư viện Tỉnh Bình Dương",
+      "author": "Thư viện Tỉnh Bình Dương",
+      "publisher": "Thư viện Bình Dương",
+      "url": "https://www.thuvienbinhduong.org.vn/",
+      "note": "Kho lưu trữ địa chí và văn hóa truyền thống Bình Dương."
+    },
+    {
+      "id": "src-hoithao-2026",
+      "title": "Kế hoạch phối hợp tổ chức Hội thảo khoa học 'Quản lý, bảo vệ và phát huy giá trị di sản văn hóa phi vật thể quốc gia Võ Lâm Tân Khánh Bà Trà' & Thư mời Lễ giỗ Tổ",
+      "author": "Bảo tàng Bình Dương, UBND phường Tân Khánh & Môn phái Võ Lâm Tân Khánh Bà Trà",
+      "publisher": "Sở Văn hóa và Thể thao TP. Hồ Chí Minh / Bảo tàng Bình Dương",
+      "publishedDate": "2026-10-26",
+      "note": "Tài liệu lưu trữ nội bộ gia đình & môn phái về sự kiện ngày 06/12/2026 tại phường Tân Khánh."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-1914",
+      "dateLabel": "Năm 1914",
+      "yearSort": 1914,
+      "stage": "que-huong-gia-dinh",
+      "stageLabel": "Quê hương và gia đình",
+      "title": "Chào đời tại vùng đất võ Tân Khánh",
+      "summary": "Đại lão Võ sư Hồ Văn Lành sinh năm 1914 tại vùng đất Tân Phước Khánh (nay thuộc phường Tân Khánh, khu vực Bình Dương / TP.HCM) – cái nôi của môn phái Võ Lâm Tân Khánh – Bà Trà.",
+      "details": "Sinh trưởng trong bối cảnh vùng đất miền Đông Nam Bộ giàu truyền thống thượng võ và tinh thần khai hoang, tự vệ. Ngày tháng sinh chính xác trong giấy tờ gia đình đang được đối chiếu để hoàn thiện hồ sơ lưu trữ.",
+      "sourceIds": ["src-soha-xuyen-tam-cuoc", "src-thanhnien-huyen-thoai"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tl-1927",
+      "dateLabel": "Khoảng năm 1927 (năm 13 tuổi)",
+      "yearSort": 1927,
+      "stage": "hoc-vo-bay-phien",
+      "stageLabel": "Học võ với thầy Bảy Phiên",
+      "title": "Theo học võ nghệ với người dượng – thầy Bảy Phiên",
+      "summary": "Từ năm 13 tuổi, Hồ Văn Lành bắt đầu thụ giáo tinh hoa võ thuật Tân Khánh từ người thầy đầu tiên là võ sư Võ Văn Phiên (thường gọi là thầy Bảy Phiên).",
+      "details": "Dưới sự dìu dắt nghiêm khắc của thầy Bảy Phiên, ông rèn luyện nền tảng căn bản công, tấn pháp, quyền thuật và binh khí của dòng võ Tân Khánh – Bà Trà. Chi tiết các năm thọ giáo cụ thể tại quê nhà tiếp tục được gia đình bổ sung.",
+      "sourceIds": ["src-vocotruyen-2019", "src-soha-xuyen-tam-cuoc"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tl-1935-1950",
+      "dateLabel": "Thập niên 1930 – 1940",
+      "yearSort": 1940,
+      "stage": "ren-luyen-thuong-dai",
+      "stageLabel": "Quá trình rèn luyện và thượng đài",
+      "title": "Rèn luyện thực chiến và bước lên võ đài",
+      "summary": "Khổ luyện thành tài với các đòn đánh nhanh, mạnh và hiểm hóc, đặc biệt là tuyệt kỹ 'Xuyên tâm cước' cùng chiến thuật 'trá tẩu'.",
+      "details": "Các bài viết báo chí ghi nhận ông từng tham gia thi đấu và khẳng định bản lĩnh trên võ đài trước khi chuyển trọng tâm sang truyền dạy tại Sài Gòn. Danh sách từng trận đấu và niên đại cụ thể đang ở trạng thái chờ xác minh thêm từ tư liệu báo cũ.",
+      "sourceIds": ["src-soha-xuyen-tam-cuoc"],
+      "verificationStatus": "pending_verification"
+    },
+    {
+      "id": "tl-1950s",
+      "dateLabel": "Những năm 1950",
+      "yearSort": 1954,
+      "stage": "vo-duong-tu-thien",
+      "stageLabel": "Thành lập và phát triển Võ đường Từ Thiện",
+      "title": "Xuống Sài Gòn lập Võ đường Từ Thiện tại Cầu Muối",
+      "summary": "Võ sư Hồ Văn Lành xuống Sài Gòn lập võ đường ở khu vực Cầu Muối, lấy võ danh 'Từ Thiện' để hành đạo, dạy võ và cứu người.",
+      "details": "Tại khu vực Cầu Muối vốn phức tạp về trật tự thời bấy giờ, ông vừa truyền dạy võ nghệ, vừa hành y Đông y giúp người nghèo, dùng uy đức cảm hóa nhiều thanh niên lầm đường lạc lối hoàn lương. Năm 1954 cũng là năm con trai út của ông là võ sư Hồ Tường chào đời.",
+      "sourceIds": ["src-soha-hoan-luong", "src-tuoitre-41-nam"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tl-1965-1975",
+      "dateLabel": "Giai đoạn 1965 – 1975",
+      "yearSort": 1968,
+      "stage": "hoat-dong-gioi-vo",
+      "stageLabel": "Hoạt động trong giới võ thuật",
+      "title": "Được tôn vinh trong 'Tứ tú' làng võ Sài Gòn",
+      "summary": "Cùng với các võ sư Xuân Bình, Trần Xil và Lý Huỳnh, võ sư Hồ Văn Lành (Từ Thiện) được giới võ thuật và báo chí Sài Gòn tôn phong là 'Tứ tú' nhờ công đào tạo nhiều võ sĩ ưu tú.",
+      "details": "Ông là sáng lập viên của Tổng hội Võ học miền Nam Việt Nam, được trao Bằng Danh dự ưu hạng về thành tích đào tạo võ sĩ. Võ đường Từ Thiện quy tụ hàng trăm môn sinh; nam võ sĩ thường mang họ 'Từ' (như Từ Thanh Nghĩa, Từ Trung Tín, Từ Y Văn...), nữ mang họ 'Hồ'.",
+      "sourceIds": ["src-tuoitre-41-nam", "src-vocotruyen-2019"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tl-1972",
+      "dateLabel": "Năm 1972",
+      "yearSort": 1972,
+      "stage": "dao-tao-mon-sinh",
+      "stageLabel": "Đào tạo các thế hệ môn sinh",
+      "title": "Truyền trao trách nhiệm huấn luyện cho thế hệ kế cận",
+      "summary": "Con trai út Hồ Tường chính thức đảm nhận vai trò huấn luyện viên tại Võ đường Từ Thiện từ năm 1972, tiếp nối mạch truyền thừa gia tộc và môn phái.",
+      "details": "Đây là dấu mốc chuyển giao quan trọng giúp hệ thống bài bản và phương pháp huấn luyện của Võ đường Từ Thiện được chuẩn hóa và lưu giữ liên tục.",
+      "sourceIds": ["src-tuoitre-41-nam", "src-thanhnien-huyen-thoai"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tl-1975-2000",
+      "dateLabel": "Sau năm 1975",
+      "yearSort": 1980,
+      "stage": "truyen-ba-vo-thuat",
+      "stageLabel": "Con đường truyền bá võ thuật",
+      "title": "Kiên trì giữ lửa môn phái qua giai đoạn khó khăn",
+      "summary": "Dù số lượng môn sinh có lúc thưa vắng sau biến động lịch sử năm 1975, cha con võ sư Hồ Văn Lành và Hồ Tường vẫn kiên trì bám trụ để môn phái không bị thất truyền.",
+      "details": "Ông dày công sưu tầm, hệ thống hóa khoảng 200 bài quyền và binh khí của môn phái Võ Lâm Tân Khánh – Bà Trà để truyền lại cho các thế hệ môn đệ.",
+      "sourceIds": ["src-tuoitre-41-nam", "src-soha-xuyen-tam-cuoc"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tl-2005",
+      "dateLabel": "Năm 2005",
+      "yearSort": 2005,
+      "stage": "nhung-nam-cuoi-doi",
+      "stageLabel": "Những năm tháng cuối đời",
+      "title": "Tạ thế, hưởng thọ 91 tuổi",
+      "summary": "Đại lão Võ sư Hồ Văn Lành (Từ Thiện) qua đời năm 2005, hưởng thọ 91 tuổi, để lại sự kính trọng sâu sắc trong giới võ cổ truyền Việt Nam.",
+      "details": "Ngày mất chính xác theo âm lịch và dương lịch cùng nghi thức tưởng niệm tại gia đình sẽ được cập nhật thêm sau khi đối chiếu gia phả.",
+      "sourceIds": ["src-soha-xuyen-tam-cuoc"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tl-2021",
+      "dateLabel": "Tháng 02 năm 2021",
+      "yearSort": 2021,
+      "stage": "di-san-de-lai",
+      "stageLabel": "Di sản để lại",
+      "title": "Võ Lâm Tân Khánh Bà Trà được công nhận Di sản văn hóa phi vật thể quốc gia",
+      "summary": "Bộ Văn hóa, Thể thao và Du lịch chính thức ghi danh Võ Lâm Tân Khánh – Bà Trà vào Danh mục Di sản văn hóa phi vật thể quốc gia.",
+      "details": "Thành quả này có sự đóng góp nền tảng từ công lao bảo tồn, hệ thống hóa và truyền bá bền bỉ của cố Chưởng môn Hồ Văn Lành cùng thế hệ kế thừa như TS. Võ sư Hồ Tường.",
+      "sourceIds": ["src-thanhnien-huyen-thoai", "src-hoithao-2026"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "tl-2026",
+      "dateLabel": "Ngày 06/12/2026",
+      "yearSort": 2026,
+      "stage": "di-san-de-lai",
+      "stageLabel": "Di sản để lại",
+      "title": "Lễ giỗ Tổ và Hội thảo khoa học bảo tồn Di sản Võ Lâm Tân Khánh Bà Trà",
+      "summary": "Bảo tàng Bình Dương, UBND phường Tân Khánh và Môn phái Võ Lâm Tân Khánh Bà Trà phối hợp tổ chức Lễ giỗ Tổ và Hội thảo khoa học cấp địa phương/thành phố.",
+      "details": "Sự kiện dự kiến có 300 đại biểu tham dự tại phường Tân Khánh nhằm trao đổi giải pháp quản lý, bảo vệ và phát huy giá trị di sản văn hóa phi vật thể quốc gia Võ Lâm Tân Khánh Bà Trà.",
+      "sourceIds": ["src-hoithao-2026"],
+      "verificationStatus": "verified"
+    }
+  ],
+  "dojoStories": [
+    {
+      "id": "dojo-1",
+      "title": "Nguồn gốc tên gọi 'Võ đường Từ Thiện'",
+      "category": "y-nghia",
+      "authorOrNarrator": "Tổng hợp từ tư liệu báo chí & môn phái",
+      "role": "Biên tập Bảo tàng số",
+      "period": "Thập niên 1950",
+      "content": "Khi rời quê hương Bình Dương xuống Sài Gòn lập nghiệp và mở lò võ tại khu vực Cầu Muối, võ sư Hồ Văn Lành chọn danh hiệu 'Từ Thiện' làm tên gọi võ học và tên võ đường. Danh hiệu này gắn liền với nếp sống trượng nghĩa: dạy võ để rèn nhân cách, bốc thuốc Đông y cứu giúp người nghèo khó và dang tay đón nhận, cảm hóa những thanh niên từng lầm đường lạc lối.",
+      "sourceIds": ["src-soha-hoan-luong", "src-vocotruyen-2019"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "dojo-2",
+      "title": "Khu vực Cầu Muối và hành trình cảm hóa người lầm lỡ",
+      "category": "giao-duc",
+      "authorOrNarrator": "Ghi chép từ tư liệu báo Soha & Tuổi Trẻ",
+      "role": "Tư liệu báo chí",
+      "period": "Trước năm 1975",
+      "content": "Cầu Muối (Sài Gòn) những năm 1950–1975 là vùng đất lao động phức tạp, nhiều băng nhóm giang hồ. Bằng bản lĩnh võ học thực chiến và tấm lòng bao dung, võ sư Hồ Văn Lành không dùng bạo lực để thị uy mà lấy đức phục nhân. Nhiều tay anh chị sau khi chạm trán hoặc chứng kiến đạo hạnh của ông đã xin bái sư, rũ bỏ quá khứ đao búa để trở thành người lương thiện, sống bằng nghề lao động chân chính hoặc theo nghiệp võ đài.",
+      "sourceIds": ["src-soha-hoan-luong"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "dojo-3",
+      "title": "Quy ước đặt võ danh họ 'Từ' và họ 'Hồ' cho môn sinh",
+      "category": "lich-su",
+      "authorOrNarrator": "Tư liệu truyền thống Võ đường Từ Thiện",
+      "role": "Tư liệu môn phái",
+      "period": "1965 – 1975",
+      "content": "Trong giai đoạn hưng thịnh trước năm 1975, Võ đường Từ Thiện là một trong những lò võ đào tạo nhiều võ sĩ thượng đài nhất Sài Gòn. Khi bước lên đài hoặc chính thức nhập môn sâu, nhiều nam võ sĩ được đặt võ danh mang họ 'Từ' (như Từ Thanh Nghĩa, Từ Trung Tín, Từ Y Văn...), còn các nữ võ sĩ mang họ 'Hồ', thể hiện tình thầy trò gắn bó như người một nhà.",
+      "sourceIds": ["src-tuoitre-41-nam", "src-vocotruyen-2019"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "dojo-4",
+      "title": "Ký ức về những buổi tập sau năm 1975",
+      "category": "hoi-uc",
+      "authorOrNarrator": "Võ sư Hồ Tường (theo ghi chép báo Tuổi Trẻ)",
+      "role": "Con trai út & Truyền nhân",
+      "period": "Sau 1975",
+      "content": "Sau năm 1975, đời sống xã hội nhiều đổi thay khiến số lượng môn sinh tại lò võ Cầu Muối giảm mạnh so với thời kỳ hàng trăm người theo học trước đó. Tuy vậy, cha con võ sư Hồ Văn Lành và Hồ Tường vẫn giữ sân tập, bền bỉ truyền dạy từng bài quyền, từng thế binh khí để dòng chảy Tân Khánh – Bà Trà không bị đứt đoạn. Những hồi ức chi tiết hơn từ các cựu môn sinh đang được tiếp tục thu thập.",
+      "sourceIds": ["src-tuoitre-41-nam"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "dojo-5",
+      "title": "Kho lưu trữ hồi ức học trò Võ đường Từ Thiện (Đang mở rộng)",
+      "category": "hoi-uc",
+      "authorOrNarrator": "Ban Biên Tập Bảo tàng số",
+      "role": "Thông báo xác minh",
+      "period": "Nhiều thời kỳ",
+      "content": "Các câu chuyện chi tiết về từng môn sinh, địa chỉ cụ thể các cơ sở tập luyện xưa và ảnh tư liệu sân tập Cầu Muối đang được đối chiếu cùng gia đình và các cựu môn sinh để bổ sung vào hồ sơ chính thức.",
+      "sourceIds": ["src-hoithao-2026"],
+      "verificationStatus": "pending_verification"
+    }
+  ],
+  "martialHeritage": [
+    {
+      "id": "mh-origin",
+      "category": "truyen-thua",
+      "name": "Nguồn gốc Võ Lâm Tân Khánh – Bà Trà (TAKHADO)",
+      "description": "Môn phái võ cổ truyền hình thành từ thế kỷ XVII – XIX trên vùng đất Tân Khánh (nay thuộc phường Tân Khánh, TP.HCM / khu vực Bình Dương), kết hợp võ nghệ truyền thống Bình Định thời Tây Sơn với kinh nghiệm thực chiến khai hoang, chống thú dữ và giữ gìn xóm làng.",
+      "originNote": "Gắn liền với giai thoại bà Võ Thị Trà (hậu duệ tướng nhà Tây Sơn) mở quán nước 'thanh gươm treo trên quầy' và lò võ tại Bình Chuẩn giúp dân nghèo, trừng trị cường hào.",
+      "sourceIds": ["src-thanhnien-huyen-thoai", "src-thuvien-binhduong-article"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mh-xuyen-tam-cuoc",
+      "category": "ky-thuat",
+      "name": "Tuyệt kỹ 'Xuyên tâm cước' và chiến thuật 'Trá tẩu'",
+      "description": "Kỹ thuật cước pháp đặc trưng gắn liền với tên tuổi Đại lão Võ sư Hồ Văn Lành: kết hợp thế 'trá tẩu' (vờ quay lưng thoái lui để nhử đối phương ham đòn đuổi theo) rồi tung cú đá ngược cực nhanh và uy lực vào vùng chấn thủy.",
+      "originNote": "Được nhắc đến trong các tư liệu báo chí về trận đấu giữa võ sư Hồ Văn Lành và đối thủ Mai Xe Ngựa. Chi tiết kỹ thuật tập luyện nội bộ chỉ trình bày ở mức mô tả lịch sử, không tự ý biên soạn giáo trình kỹ thuật khi chưa có tài liệu huấn luyện gốc.",
+      "sourceIds": ["src-soha-xuyen-tam-cuoc"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mh-quyen-co",
+      "category": "quyen-thuat",
+      "name": "Hệ thống danh quyền cổ truyền của môn phái",
+      "description": "Các bài quyền tiêu biểu được lưu truyền và biến hóa phù hợp với thực chiến Nam Bộ: Ngọc trản, Lão mai quyền, Thần đồng quyền, Thái Sơn, Tấn Nhứt, Huỳnh Long quá hải, Đồng Nhi (Bát tiên quyền), Thiền Sư...",
+      "originNote": "Cố võ sư Hồ Văn Lành đã dày công sưu tầm, nâng tổng số bài bản chuyên môn của môn phái lên khoảng 200 bài quyền và binh khí.",
+      "sourceIds": ["src-soha-xuyen-tam-cuoc", "src-thanhnien-huyen-thoai"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mh-binh-khi",
+      "category": "binh-khi",
+      "name": "Hệ thống binh khí: Roi mật cật, Siêu, Đao, Kiếm và Võ khăn rằn",
+      "description": "Môn phái sử dụng đa dạng binh khí như côn (roi làm từ lõi cây mật cật), đao, kiếm, thương, Siêu Thái Dương, Siêu Thái Âm, song kiếm. Đặc biệt có kỹ thuật sử dụng chiếc khăn rằn Nam Bộ làm binh khí mềm (quật, móc, khóa, tước vũ khí).",
+      "originNote": "Năm 1993, võ sư Hồ Tường sáng tạo bài 'Tứ Linh đao', được Liên đoàn Võ thuật Cổ truyền Việt Nam chọn làm một trong các bài binh khí thống nhất quốc gia.",
+      "sourceIds": ["src-thanhnien-huyen-thoai", "src-thuvien-binhduong-article"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mh-bai-thieu-da-ho",
+      "category": "bai-thieu",
+      "name": "Bài thiệu 10 thế 'Đả hổ' lịch sử",
+      "description": "Hệ thống câu thiệu vần điệu giúp môn sinh ghi nhớ bộ pháp, nhịp điệu và thần thái của 10 thế võ đánh cọp gắn với các bậc tiền bối môn phái (như anh em ông Hai Ất, Ba Giá).",
+      "excerpt": "1. Thứ nhất hoành đả hỏa xa / 2. Thứ hai phù phóng / 3. Thứ ba roi hoành / 4. Thứ bốn phục hổ tang tành / 5. Thứ năm xà địa giữ mình cho xinh / 6. Thứ sáu roi đăm lèo / 7. Thứ bảy hồi mã đừng theo mà lầm / 8. Thứ tám phục hổ đạt trùng / 9. Thứ chín bát tự / 10. Thứ mười đâm đôi.",
+      "originNote": "Trích dẫn theo lời giảng và công trình nghiên cứu được công bố của TS. Võ sư Hồ Tường trên báo Thanh Niên.",
+      "sourceIds": ["src-thanhnien-huyen-thoai"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mh-tai-lieu-huan-luyen",
+      "category": "tu-lieu",
+      "name": "Giáo trình và tài liệu huấn luyện gốc tại Võ đường Từ Thiện",
+      "description": "Tư liệu sổ tay ghi chép bài bản, sơ đồ tấn pháp và tài liệu tham luận tại Hội thảo khoa học Võ Lâm Tân Khánh Bà Trà đang được số hóa.",
+      "originNote": "Đang chờ gia đình và môn phái cung cấp bản scan gốc để đối chiếu và công bố có chọn lọc.",
+      "sourceIds": ["src-hoithao-2026"],
+      "verificationStatus": "pending_verification"
+    }
+  ],
+  "disciples": [
+    {
+      "id": "disc-hovien",
+      "fullName": "Võ Văn Phiên (Thầy Bảy Phiên)",
+      "martialName": "Bảy Phiên",
+      "generation": 5,
+      "generationLabel": "Thế hệ tiền bối (Đời thứ 5 / Thầy truyền dạy)",
+      "studyPeriod": "Thế hệ trước 1927",
+      "dojo": "Tân Khánh – Bình Dương",
+      "verifiedAchievements": [
+        "Người dượng và người thầy đầu tiên truyền dạy võ nghệ Tân Khánh cho Hồ Văn Lành từ năm 1927."
+      ],
+      "memoryOfMaster": "Là cầu nối trực tiếp truyền trao tinh hoa võ cổ truyền Tân Khánh đến Đại lão Võ sư Hồ Văn Lành.",
+      "sourceIds": ["src-vocotruyen-2019"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "disc-hovanhanh",
+      "fullName": "Hồ Văn Lành",
+      "martialName": "Từ Thiện",
+      "generation": 6,
+      "generationLabel": "Thế hệ thứ 6 (Chưởng môn – Người sáng lập Võ đường Từ Thiện)",
+      "studyPeriod": "1927 – 2005",
+      "dojo": "Võ đường Từ Thiện (Cầu Muối, Sài Gòn)",
+      "verifiedAchievements": [
+        "Một trong 'Tứ tú' làng võ Sài Gòn (cùng Xuân Bình, Trần Xil, Lý Huỳnh)",
+        "Sáng lập viên Tổng hội Võ học miền Nam Việt Nam",
+        "Sưu tầm, hệ thống hóa khoảng 200 bài quyền và binh khí Tân Khánh – Bà Trà",
+        "Được trao Bằng Danh dự ưu hạng về thành tích đào tạo võ sĩ"
+      ],
+      "memoryOfMaster": "Một đời truyền võ, hành y cứu người và cảm hóa biết bao phận đời lầm lỡ trở về nẻo thiện.",
+      "sourceIds": ["src-soha-xuyen-tam-cuoc", "src-tuoitre-41-nam", "src-vocotruyen-2019"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "disc-hotuong",
+      "fullName": "TS. Võ sư Hồ Tường",
+      "martialName": "Hồ Tường",
+      "generation": 7,
+      "generationLabel": "Thế hệ thứ 7 (Con trai út & Chưởng môn kế thừa)",
+      "studyPeriod": "Từ 1954 – nay (Huấn luyện viên chính thức từ 1972)",
+      "dojo": "Võ đường Từ Thiện / Môn phái VLTKBT",
+      "verifiedAchievements": [
+        "Chưởng môn kế thừa môn phái Võ Lâm Tân Khánh – Bà Trà",
+        "Tác giả bài 'Tứ Linh đao' (1993) – bài binh khí thống nhất của Liên đoàn Võ thuật Cổ truyền Việt Nam",
+        "Tiến sĩ, nhà nghiên cứu văn hóa – lịch sử võ thuật cổ truyền Việt Nam"
+      ],
+      "memoryOfMaster": "Cùng thân phụ kiên trì bám trụ qua giai đoạn khó khăn sau 1975, dành trọn đời nghiên cứu, giảng dạy và đưa môn phái trở thành Di sản văn hóa phi vật thể quốc gia.",
+      "sourceIds": ["src-tuoitre-41-nam", "src-thanhnien-huyen-thoai"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "disc-tuthanhnghia",
+      "fullName": "Từ Thanh Nghĩa",
+      "martialName": "Từ Thanh Nghĩa",
+      "generation": 7,
+      "generationLabel": "Thế hệ thứ 7 (Cao đồ Võ đường Từ Thiện)",
+      "studyPeriod": "Giai đoạn trước 1975 – sau 1975",
+      "dojo": "Võ đường Từ Thiện",
+      "verifiedAchievements": [
+        "Môn sinh xuất sắc của Võ đường Từ Thiện, từng đại diện thi đấu và đạt thành tích cao ở các giải võ cổ truyền."
+      ],
+      "memoryOfMaster": "Mang họ 'Từ' theo truyền thống môn đệ Võ đường Từ Thiện. Thông tin chi tiết về năm sinh và các huy chương cụ thể đang chờ bổ sung.",
+      "sourceIds": ["src-soha-hoan-luong"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "disc-tutrungtin",
+      "fullName": "Từ Trung Tín",
+      "martialName": "Từ Trung Tín",
+      "generation": 7,
+      "generationLabel": "Thế hệ thứ 7 (Môn sinh tiêu biểu)",
+      "studyPeriod": "Giai đoạn trước 1975",
+      "dojo": "Võ đường Từ Thiện",
+      "verifiedAchievements": [
+        "Được ghi nhận trong các bài viết tư liệu là một trong những võ sĩ tiêu biểu trưởng thành từ Võ đường Từ Thiện."
+      ],
+      "memoryOfMaster": "Hồ sơ chi tiết về quá trình theo học và hồi ức cá nhân đang chờ xác minh từ gia đình và đồng môn.",
+      "sourceIds": ["src-tuoitre-41-nam"],
+      "verificationStatus": "pending_verification"
+    },
+    {
+      "id": "disc-tuyvan",
+      "fullName": "Từ Y Văn",
+      "martialName": "Từ Y Văn",
+      "generation": 7,
+      "generationLabel": "Thế hệ thứ 7 (Môn sinh tiêu biểu)",
+      "studyPeriod": "Giai đoạn trước 1975",
+      "dojo": "Võ đường Từ Thiện",
+      "verifiedAchievements": [
+        "Được nhắc đến trong tư liệu báo chí về thế hệ võ sĩ mang họ 'Từ' của Võ đường Từ Thiện."
+      ],
+      "memoryOfMaster": "Thông tin chi tiết về năm theo học và đóng góp sau này đang chờ xác minh.",
+      "sourceIds": ["src-tuoitre-41-nam"],
+      "verificationStatus": "pending_verification"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-thumoi-2026",
+      "title": "Thư mời Lễ giỗ Tổ và Hội thảo khoa học Di sản Võ Lâm Tân Khánh Bà Trà",
+      "category": "sach-tai-lieu",
+      "era": "sau-2005",
+      "eraLabel": "Sau 2005 (Bảo tồn di sản)",
+      "year": "2026",
+      "description": "Thư mời chính thức do Sở Văn hóa và Thể thao TP.HCM – Bảo tàng Bình Dương phát hành cho sự kiện ngày 06/12/2026 tại phường Tân Khánh.",
+      "mediaType": "document",
+      "sourceIds": ["src-hoithao-2026"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "gal-kehoach-2026",
+      "title": "Kế hoạch phối hợp tổ chức Hội thảo khoa học Võ Lâm Tân Khánh Bà Trà",
+      "category": "sach-tai-lieu",
+      "era": "sau-2005",
+      "eraLabel": "Sau 2005 (Bảo tồn di sản)",
+      "year": "2026",
+      "description": "Văn bản phối hợp 3 bên giữa Bảo tàng Bình Dương, UBND phường Tân Khánh và Môn phái Võ Lâm Tân Khánh Bà Trà.",
+      "mediaType": "document",
+      "sourceIds": ["src-hoithao-2026"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "gal-chandung-master",
+      "title": "Ảnh chân dung Đại lão Võ sư Từ Thiện Hồ Văn Lành",
+      "category": "chan-dung",
+      "era": "1975-2005",
+      "eraLabel": "1975 – 2005",
+      "year": "Chờ cập nhật ảnh gốc",
+      "description": "Khung trưng bày dành riêng cho ảnh chân dung độ phân giải cao của cố Đại lão Võ sư từ kho lưu trữ gia đình (có thể tải lên trực tiếp qua khu vực Quản trị).",
+      "mediaType": "image",
+      "sourceIds": ["src-tuoitre-41-nam"],
+      "verificationStatus": "pending_verification"
+    },
+    {
+      "id": "gal-voduoing-caumuoi",
+      "title": "Tư liệu ảnh Võ đường Từ Thiện tại Cầu Muối xưa",
+      "category": "vo-duong",
+      "era": "1954-1975",
+      "eraLabel": "1954 – 1975",
+      "year": "1954–1975",
+      "description": "Chuyên mục lưu giữ hình ảnh sân tập, bảng hiệu võ đường và các buổi tập luyện tại khu vực Cầu Muối. Đang tiếp nhận ảnh scan từ gia đình và cựu môn sinh.",
+      "mediaType": "image",
+      "sourceIds": ["src-soha-hoan-luong"],
+      "verificationStatus": "pending_verification"
+    },
+    {
+      "id": "gal-bang-danh-du",
+      "title": "Bằng Danh dự ưu hạng của Tổng nha Thanh niên (nhóm Tứ tú)",
+      "category": "bang-cap",
+      "era": "1954-1975",
+      "eraLabel": "1954 – 1975",
+      "year": "Trước 1975",
+      "description": "Chứng nhận vinh danh thành tích đào tạo võ sĩ ưu tú của bốn vị đại võ sư Sài Gòn trước 1975. Đang chờ bổ sung bản chụp hiện vật.",
+      "mediaType": "document",
+      "sourceIds": ["src-vocotruyen-2019"],
+      "verificationStatus": "pending_verification"
+    },
+    {
+      "id": "gal-di-san-2021",
+      "title": "Hồ sơ công nhận Di sản văn hóa phi vật thể quốc gia (2021)",
+      "category": "bao-chi",
+      "era": "sau-2005",
+      "eraLabel": "Sau 2005 (Bảo tồn di sản)",
+      "year": "2021",
+      "description": "Tư liệu báo chí ghi nhận sự kiện Bộ Văn hóa, Thể thao và Du lịch công nhận Võ Lâm Tân Khánh – Bà Trà là Di sản văn hóa phi vật thể quốc gia.",
+      "mediaType": "document",
+      "externalLink": "https://thanhnien.vn/huyen-thoai-vo-lam-tan-khanh-ba-tra-1851422928.htm",
+      "sourceIds": ["src-thanhnien-huyen-thoai"],
+      "verificationStatus": "verified"
+    }
+  ],
+  "articles": [
+    {
+      "id": "art-soha-1",
+      "title": "Giải mã tuyệt kỹ 'Xuyên tâm cước' của chưởng môn phái võ 'đả hổ'",
+      "author": "Ban Biên Tập Thể Thao Soha",
+      "publishedDate": "24/03/2020",
+      "newspaper": "Soha.vn",
+      "originType": "other-author",
+      "originLabel": "Bài báo của tác giả khác",
+      "editorialSummary": "Bài viết giới thiệu về cố Chưởng môn Hồ Văn Lành (Từ Thiện), tuyệt kỹ đá ngược 'Xuyên tâm cước' kết hợp thế 'trá tẩu' cùng công sức sưu tầm khoảng 200 bài quyền và binh khí của môn phái Võ Lâm Tân Khánh – Bà Trà.",
+      "originalUrl": "https://soha.vn/giai-ma-tuyet-ky-xuyen-tam-cuoc-cua-chuong-mon-phai-vo-da-ho-20200324091901125.htm",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "art-soha-2",
+      "title": "Màn đánh lén nhớ đời ở Sài Gòn và chặng đường hoàn lương của cao đồ phái võ 'đả hổ'",
+      "author": "Ban Biên Tập Thể Thao Soha",
+      "publishedDate": "09/04/2020",
+      "newspaper": "Soha.vn",
+      "originType": "other-author",
+      "originLabel": "Bài báo của tác giả khác",
+      "editorialSummary": "Ghi lại bối cảnh võ sư Hồ Văn Lành mở Võ đường Từ Thiện ở khu vực Cầu Muối – Sài Gòn, dùng võ đức và y thuật để cảm hóa nhiều thanh niên giang hồ hoàn lương.",
+      "originalUrl": "https://soha.vn/man-danh-len-nho-doi-o-sai-gon-va-chang-duong-hoan-luong-cua-cao-do-phai-vo-da-ho-20200409075758365.htm",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "art-thanhnien-1",
+      "title": "Huyền thoại võ lâm Tân Khánh - Bà Trà",
+      "author": "Phóng viên Báo Thanh Niên (dẫn lời kể TS. Võ sư Hồ Tường)",
+      "publishedDate": "02/2021",
+      "newspaper": "Báo Thanh Niên",
+      "originType": "ho-tuong-interview",
+      "originLabel": "Bài phỏng vấn / dẫn lời võ sư Hồ Tường",
+      "editorialSummary": "Khái quát lịch sử hình thành môn phái từ thời khai hoang, giai thoại bà Võ Thị Trà, hệ thống bài quyền, bài thiệu 10 thế đả hổ và dấu mốc trở thành Di sản văn hóa phi vật thể quốc gia.",
+      "originalUrl": "https://thanhnien.vn/huyen-thoai-vo-lam-tan-khanh-ba-tra-1851422928.htm",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "art-tuoitre-1",
+      "title": "Chuyện kể sau 41 năm...",
+      "author": "Phóng viên Báo Tuổi Trẻ (ghi chép lời kể TS. Võ sư Hồ Tường)",
+      "publishedDate": "01/05/2016",
+      "newspaper": "Báo Tuổi Trẻ",
+      "originType": "ho-tuong-interview",
+      "originLabel": "Bài phỏng vấn / ghi chép về Hồ Tường",
+      "editorialSummary": "Hồi ức về chặng đường 41 năm sau 1975 của gia đình cố võ sư Hồ Văn Lành và con trai Hồ Tường trong nỗ lực giữ lửa cho Võ đường Từ Thiện và môn phái Tân Khánh – Bà Trà.",
+      "originalUrl": "https://tuoitre.vn/chuyen-ke-sau-41-nam-1093636.htm",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "art-thuvien-bd",
+      "title": "Tư liệu địa chí về Võ lâm Tân Khánh – Bà Trà",
+      "author": "Thư viện Tỉnh Bình Dương",
+      "publishedDate": "Lưu trữ địa chí",
+      "newspaper": "Thư viện Bình Dương",
+      "originType": "other-author",
+      "originLabel": "Tư liệu cơ quan văn hóa",
+      "editorialSummary": "Bài nghiên cứu địa chí cung cấp bối cảnh lịch sử, không gian văn hóa vùng Tân Khánh – Bình Chuẩn và giá trị cộng đồng của môn phái.",
+      "originalUrl": "https://www.thuvienbinhduong.org.vn/?ArticleId=1060f6a7-9f83-46aa-82f9-6472dd0e010b",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "art-vocotruyen-1",
+      "title": "Tư liệu Võ cổ truyền Việt Nam – Chuyên mục tháng 11/2019",
+      "author": "Ban Biên Tập Võ Cổ Truyền (có các bài viết nghiên cứu của võ sư Hồ Tường)",
+      "publishedDate": "11/2019",
+      "newspaper": "VoCoTruyen.vn",
+      "originType": "ho-tuong-written",
+      "originLabel": "Bài viết / chuyên khảo của Hồ Tường & đồng tác giả",
+      "editorialSummary": "Tổng hợp các bài viết chuyên sâu về lịch sử võ cổ truyền miền Nam, tiểu sử thầy Bảy Phiên, võ sư Hồ Văn Lành và hệ thống truyền thừa.",
+      "originalUrl": "https://www.vocotruyen.vn/2019/11/",
+      "verificationStatus": "verified"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-sample-1",
+      "type": "tribute",
+      "senderName": "Ban Biên Tập Bảo Tàng Số",
+      "senderRelation": "Đơn vị xây dựng & lưu trữ",
+      "title": "Lời tri ân mở đầu sổ lưu bút",
+      "content": "Kính dâng nén tâm hương tưởng nhớ Đại lão Võ sư Từ Thiện Hồ Văn Lành – người đã dành trọn cuộc đời gìn giữ tinh hoa Võ Lâm Tân Khánh Bà Trà và gieo mầm nhân ái qua bao thế hệ môn sinh.",
+      "submittedAt": "2026-12-01T08:00:00.000Z",
+      "status": "approved"
+    }
+  ]
+}
